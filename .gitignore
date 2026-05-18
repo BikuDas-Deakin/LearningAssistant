@@ -1,0 +1,12 @@
+# Build output
+build/
+app/build/
+.gradle/
+
+# Local config
+local.properties
+*.iml
+
+# IDE
+.idea/
+.DS_Store
